@@ -1,0 +1,458 @@
+
+
+
+export const categories = [
+  { name: "Growth", slug: "growth" , icon: "TrendingUp" },
+  { name: "Mindset", slug: "mindset", icon: "Brain" },
+  { name: "Life Lessons", slug: "life-lessons", icon: "BookOpen" },
+  { name: "Creativity", slug: "creativity", icon: "Palette" },
+  { name: "Productivity", slug: "productivity", icon: "CheckCircle" },
+  { name: "Reflection", slug: "reflection", icon: "MessageCircle" },
+];
+export const posts = [
+  {
+    id: 1,
+    slug: "learning-to-slow-down",
+    categories: ["Growth", "Mindset"],
+    title: "Learning to Slow Down",
+    excerpt: "Why slowing down changed my perspective on productivity and growth.",
+    date: "March 1, 2026",
+    image: "https://images.pexels.com/photos/733852/pexels-photo-733852.jpeg",
+    content: `
+Slowing down is not about doing less.
+It is about focusing on what truly matters.
+
+In a world that celebrates speed, choosing calm
+is a powerful act of intention.
+
+When I began prioritizing clarity over urgency,
+my work improved and so did my peace of mind.
+    `,
+  },
+  {
+    id: 2,
+    slug: "building-consistency",
+    categories: ["Growth", "Productivity"],
+    title: "Building Consistency",
+    excerpt: "Small daily habits that created meaningful long-term change.",
+    date: "February 24, 2026",
+    image: "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg",
+    content: `
+Consistency is rarely dramatic.
+It is quiet, repetitive, and often unnoticed.
+
+But over time, small daily actions compound
+into meaningful transformation.
+
+Success is less about intensity
+and more about rhythm.
+    `,
+  },
+  {
+    id: 3,
+    slug: "the-power-of-reflection",
+    categories: ["Reflection"],
+    title: "The Power of Reflection",
+    excerpt: "How reflection helps us grow with awareness and intention.",
+    date: "February 18, 2026",
+    image: "https://images.pexels.com/photos/904616/pexels-photo-904616.jpeg",
+    content: `
+Reflection allows us to pause and examine
+where we are and where we are going.
+
+Growth without awareness is accidental.
+Reflection makes it intentional.
+    `,
+  },
+  {
+    id: 4,
+    slug: "creative-discipline",
+    categories: ["Creativity", "Productivity"],
+    title: "Creative Discipline",
+    excerpt: "Why structure is the secret behind sustainable creativity.",
+    date: "February 10, 2026",
+    image: "https://images.pexels.com/photos/3059748/pexels-photo-3059748.jpeg",
+    content: `
+Creativity thrives inside structure.
+
+When we design boundaries,
+we create space for imagination to expand.
+
+Discipline is not restriction —
+it is freedom in disguise.
+    `,
+  },
+
+  // From here same pattern for remaining posts
+
+  {
+    id: 5,
+    slug: "morning-rituals-that-matter",
+    categories: ["Growth", "Productivity"],
+    title: "Morning Rituals That Matter",
+    excerpt: "Designing a morning routine that aligns with your goals.",
+    date: "February 2, 2026",
+    image: "https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg",
+    content: `The way we begin our mornings shapes the rest of our day. Intentional rituals create clarity and focus.`,
+  },
+  {
+    id: 6,
+    slug: "embracing-quiet-moments",
+    categories: ["Mindset", "Reflection"],
+    title: "Embracing Quiet Moments",
+    excerpt: "Finding clarity in silence and stillness.",
+    date: "January 28, 2026",
+    image: "https://images.pexels.com/photos/15286/pexels-photo.jpg",
+    content: `Silence is not empty. It is full of answers waiting to be heard.`,
+  },
+  {
+    id: 7,
+    slug: "lessons-from-failure",
+    categories: ["Growth", "Mindset"],
+    title: "Lessons From Failure",
+    excerpt: "Why setbacks are often the best teachers.",
+    date: "January 20, 2026",
+    image: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg",
+    content: `Failure is feedback. It refines us and strengthens resilience`,
+  },
+  {
+    id: 8,
+    slug: "digital-minimalism",
+    categories: ["Mindset", "Productivity"],
+    title: "Digital Minimalism",
+    excerpt: "Reducing digital noise to live more intentionally.",
+    date: "January 14, 2026",
+    image: "https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg",
+    content: `Technology should serve us, not control us.`,
+  },
+  {
+    id: 9,
+    slug: "finding-balance",
+    categories: ["Life Lessons", "Mindset"],
+    title: "Finding Balance",
+    excerpt: "Work, life, and everything in between.",
+    date: "January 6, 2026",
+    image: "https://images.pexels.com/photos/3560044/pexels-photo-3560044.jpeg",
+    content: `Balance is not perfection. It is awareness and adjustment.`,
+  },
+  {
+    id: 10,
+    slug: "the-art-of-journaling",
+    categories: ["Reflection", "Mindset"],
+    title: "The Art of Journaling",
+    excerpt: "Turning thoughts into clarity through writing.",
+    date: "December 28, 2025",
+    image: "https://images.pexels.com/photos/261763/pexels-photo-261763.jpeg",
+    content: `Writing transforms confusion into clarity.`,
+  },
+  {
+    id: 11,
+    slug: "mindset-shifts",
+    categories: ["Mindset"],
+    title: "Mindset Shifts",
+    excerpt: "Changing how you think can change everything.",
+    date: "December 18, 2025",
+    image: "https://images.pexels.com/photos/3760856/pexels-photo-3760856.jpeg",
+    content: `Your mindset defines your reality.`,
+  },
+  {
+    id: 12,
+    slug: "the-beauty-of-simplicity",
+    categories: ["Mindset", "Life Lessons"],
+    title: "The Beauty of Simplicity",
+    excerpt: "Why less is often more in life and work.",
+    date: "December 10, 2025",
+    image: "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg",
+    content: `Simplicity removes distraction and reveals essence`,
+  },
+  {
+    id: 13,
+    slug: "overcoming-self-doubt",
+    categories: ["Mindset", "Growth"],
+    title: "Overcoming Self-Doubt",
+    excerpt: "Building confidence one step at a time.",
+    date: "December 1, 2025",
+    image: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg",
+    content: `Confidence grows through action, not waiting.`,
+  },
+  {
+    id: 14,
+    slug: "designing-your-ideal-day",
+    categories: ["Productivity", "Life Lessons"],
+    title: "Designing Your Ideal Day",
+    excerpt: "How intentional planning improves daily life.",
+    date: "November 24, 2025",
+    image: "https://images.pexels.com/photos/3075993/pexels-photo-3075993.jpeg",
+    content: `A well-designed day builds a meaningful life.`,
+  },
+  {
+    id: 15,
+    slug: "slow-growth",
+    categories: ["Growth", "Mindset"],
+    title: "Slow Growth",
+    excerpt: "Why steady progress beats instant success.",
+    date: "November 18, 2025",
+    image: "https://images.pexels.com/photos/158651/news-newsletter-newspaper-information-158651.jpeg",
+    content: `Growth that lasts is rarely rushed.`,
+  },
+  {
+    id: 16,
+    slug: "learning-in-public",
+    categories: ["Growth", "Mindset"],
+    title: "Learning in Public",
+    excerpt: "Sharing your journey openly builds confidence.",
+    date: "November 10, 2025",
+    image: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg",
+    content: `Transparency accelerates growth.`,
+  },
+  {
+    id: 17,
+    slug: "creative-breakthroughs",
+    categories: ["Creativity", "Growth"],
+    title: "Creative Breakthroughs",
+    excerpt: "Moments that reshape your perspective.",
+    date: "November 2, 2025",
+    image: "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg",
+    content: `Breakthroughs often come after persistence.`,
+  },
+  {
+    id: 18,
+    slug: "living-with-intention",
+    categories: ["Mindset", "Life Lessons"],
+    title: "Living With Intention",
+    excerpt: "Aligning your actions with your values.",
+    date: "October 25, 2025",
+    image: "https://images.pexels.com/photos/936722/pexels-photo-936722.jpeg",
+    content: `Intentional living creates alignment and clarity.`,
+  },
+  {
+    id: 19,
+    slug: "handling-burnout",
+    categories: ["Mindset", "Life Lessons"],
+    title: "Handling Burnout",
+    excerpt: "Recognizing and recovering from mental fatigue.",
+    date: "October 18, 2025",
+    image: "https://images.pexels.com/photos/380769/pexels-photo-380769.jpeg",
+    content: `Rest is productive when exhaustion appears.`,
+  },
+  {
+    id: 20,
+    slug: "rebuilding-motivation",
+    categories: ["Mindset", "Growth"],
+    title: "Rebuilding Motivation",
+    excerpt: "How to regain momentum after setbacks.",
+    date: "October 10, 2025",
+    image: "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg",
+    content: `Momentum returns through small consistent steps.`,
+  },
+  {
+    id: 21,
+    slug: "the-long-term-vision",
+      categories: ["Mindset", "Growth"],
+    title: "The Long-Term Vision",
+    excerpt: "Thinking beyond immediate results.",
+    date: "October 2, 2025",
+    image: "https://images.pexels.com/photos/1761279/pexels-photo-1761279.jpeg",
+    content: `Vision guides discipline and patience.`,
+  },
+  {
+    id: 22,
+    slug: "staying-curious",
+    categories: ["Mindset", "Creativity"],
+    title: "Staying Curious",
+    excerpt: "Curiosity keeps creativity alive.",
+    date: "September 25, 2025",
+    image: "https://images.pexels.com/photos/4144222/pexels-photo-4144222.jpeg",
+    content: `Curiosity fuels lifelong learning.`,
+  },
+  {
+    id: 23,
+    slug: "writing-as-therapy",
+    categories: ["Reflection", "Mindset"],
+    title: "Writing as Therapy",
+    excerpt: "How journaling helps process emotions.",
+    date: "September 18, 2025",
+    image: "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+    content: `Writing helps untangle complex emotions.`,
+  },
+  {
+    id: 24,
+    slug: "growth-through-discomfort",
+    categories: ["Growth", "Mindset"],
+    title: "Growth Through Discomfort",
+    excerpt: "Why stepping outside comfort zones matters.",
+    date: "September 10, 2025",
+    image: "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg",
+    content: `Discomfort is often the doorway to growth.`,
+  },
+];
+// export const posts = [
+//   {
+//     id: 1,
+//     title: "Learning to Slow Down",
+//     excerpt: "Why slowing down changed my perspective on productivity and growth.",
+//     date: "March 1, 2026",
+//     image: "https://images.pexels.com/photos/733852/pexels-photo-733852.jpeg",
+//   },
+//   {
+//     id: 2,
+//     title: "Building Consistency",
+//     excerpt: "Small daily habits that created meaningful long-term change.",
+//     date: "February 24, 2026",
+//     image: "https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg",
+//   },
+//   {
+//     id: 3,
+//     title: "The Power of Reflection",
+//     excerpt: "How reflection helps us grow with awareness and intention.",
+//     date: "February 18, 2026",
+//     image: "https://images.pexels.com/photos/904616/pexels-photo-904616.jpeg",
+//   },
+//   {
+//     id: 4,
+//     title: "Creative Discipline",
+//     excerpt: "Why structure is the secret behind sustainable creativity.",
+//     date: "February 10, 2026",
+//     image: "https://images.pexels.com/photos/3059748/pexels-photo-3059748.jpeg",
+//   },
+//   {
+//     id: 5,
+//     title: "Morning Rituals That Matter",
+//     excerpt: "Designing a morning routine that aligns with your goals.",
+//     date: "February 2, 2026",
+//     image: "https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg",
+//   },
+//   {
+//     id: 6,
+//     title: "Embracing Quiet Moments",
+//     excerpt: "Finding clarity in silence and stillness.",
+//     date: "January 28, 2026",
+//     image: "https://images.pexels.com/photos/15286/pexels-photo.jpg",
+//   },
+//   {
+//     id: 7,
+//     title: "Lessons From Failure",
+//     excerpt: "Why setbacks are often the best teachers.",
+//     date: "January 20, 2026",
+//     image: "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg",
+//   },
+//   {
+//     id: 8,
+//     title: "Digital Minimalism",
+//     excerpt: "Reducing digital noise to live more intentionally.",
+//     date: "January 14, 2026",
+//     image: "https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg",
+//   },
+//   {
+//     id: 9,
+//     title: "Finding Balance",
+//     excerpt: "Work, life, and everything in between.",
+//     date: "January 6, 2026",
+//     image: "https://images.pexels.com/photos/3560044/pexels-photo-3560044.jpeg",
+//   },
+//   {
+//     id: 10,
+//     title: "The Art of Journaling",
+//     excerpt: "Turning thoughts into clarity through writing.",
+//     date: "December 28, 2025",
+//     image: "https://images.pexels.com/photos/261763/pexels-photo-261763.jpeg",
+//   },
+//   {
+//     id: 11,
+//     title: "Mindset Shifts",
+//     excerpt: "Changing how you think can change everything.",
+//     date: "December 18, 2025",
+//     image: "https://images.pexels.com/photos/3760856/pexels-photo-3760856.jpeg",
+//   },
+//   {
+//     id: 12,
+//     title: "The Beauty of Simplicity",
+//     excerpt: "Why less is often more in life and work.",
+//     date: "December 10, 2025",
+//     image: "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg",
+//   },
+//   {
+//     id: 13,
+//     title: "Overcoming Self-Doubt",
+//     excerpt: "Building confidence one step at a time.",
+//     date: "December 1, 2025",
+//     image: "https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg",
+//   },
+//   {
+//     id: 14,
+//     title: "Designing Your Ideal Day",
+//     excerpt: "How intentional planning improves daily life.",
+//     date: "November 24, 2025",
+//     image: "https://images.pexels.com/photos/3075993/pexels-photo-3075993.jpeg",
+//   },
+//   {
+//     id: 15,
+//     title: "Slow Growth",
+//     excerpt: "Why steady progress beats instant success.",
+//     date: "November 18, 2025",
+//     image: "https://images.pexels.com/photos/158651/news-newsletter-newspaper-information-158651.jpeg",
+//   },
+//   {
+//     id: 16,
+//     title: "Learning in Public",
+//     excerpt: "Sharing your journey openly builds confidence.",
+//     date: "November 10, 2025",
+//     image: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg",
+//   },
+//   {
+//     id: 17,
+//     title: "Creative Breakthroughs",
+//     excerpt: "Moments that reshape your perspective.",
+//     date: "November 2, 2025",
+//     image: "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg",
+//   },
+//   {
+//     id: 18,
+//     title: "Living With Intention",
+//     excerpt: "Aligning your actions with your values.",
+//     date: "October 25, 2025",
+//     image: "https://images.pexels.com/photos/936722/pexels-photo-936722.jpeg",
+//   },
+//   {
+//     id: 19,
+//     title: "Handling Burnout",
+//     excerpt: "Recognizing and recovering from mental fatigue.",
+//     date: "October 18, 2025",
+//     image: "https://images.pexels.com/photos/380769/pexels-photo-380769.jpeg",
+//   },
+//   {
+//     id: 20,
+//     title: "Rebuilding Motivation",
+//     excerpt: "How to regain momentum after setbacks.",
+//     date: "October 10, 2025",
+//     image: "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg",
+//   },
+//   {
+//     id: 21,
+//     title: "The Long-Term Vision",
+//     excerpt: "Thinking beyond immediate results.",
+//     date: "October 2, 2025",
+//     image: "https://images.pexels.com/photos/1761279/pexels-photo-1761279.jpeg",
+//   },
+//   {
+//     id: 22,
+//     title: "Staying Curious",
+//     excerpt: "Curiosity keeps creativity alive.",
+//     date: "September 25, 2025",
+//     image: "https://images.pexels.com/photos/4144222/pexels-photo-4144222.jpeg",
+//   },
+//   {
+//     id: 23,
+//     title: "Writing as Therapy",
+//     excerpt: "How journaling helps process emotions.",
+//     date: "September 18, 2025",
+//     image: "https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg",
+//   },
+//   {
+//     id: 24,
+//     title: "Growth Through Discomfort",
+//     excerpt: "Why stepping outside comfort zones matters.",
+//     date: "September 10, 2025",
+//     image: "https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg",
+//   },
+// ];
